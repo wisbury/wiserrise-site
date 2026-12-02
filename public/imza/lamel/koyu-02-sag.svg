@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Wiserrise imza: Mimari Cam Lameller · Safir & Buzul · Dengeli · 165x340 · zeminsiz -->
+<svg xmlns="http://www.w3.org/2000/svg" width="165" height="340" viewBox="0 0 165 340" fill="none">
+  <defs>
+    <clipPath id="wr-cam-02-sag-seffaf-clip-right-dark-1">
+      <rect width="165" height="340" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#wr-cam-02-sag-seffaf-clip-right-dark-1)">
+  <defs>
+    <radialGradient id="wr-cam-02-sag-seffaf-rt-cst-9" cx="95%" cy="76%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34" />
+      <stop offset="52%" stop-color="#1D4ED8" stop-opacity="0.17" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="wr-cam-02-sag-seffaf-rt-tb-2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.38" />
+      <stop offset="50%" stop-color="#1D4ED8" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="wr-cam-02-sag-seffaf-rt-ta-3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.58" />
+      <stop offset="48%" stop-color="#3B82F6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="wr-cam-02-sag-seffaf-rt-eb-4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0" />
+      <stop offset="28%" stop-color="#93C5FD" stop-opacity="0.79" />
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.48" />
+    </linearGradient>
+    <linearGradient id="wr-cam-02-sag-seffaf-rt-ea-5" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="22%" stop-color="#FFFFFF" stop-opacity="0.98" />
+      <stop offset="62%" stop-color="#BAE6FD" stop-opacity="0.80" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.52" />
+    </linearGradient>
+    <linearGradient id="wr-cam-02-sag-seffaf-rt-eg-10" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0" />
+      <stop offset="55%" stop-color="#BAE6FD" stop-opacity="0.35" />
+      <stop offset="82%" stop-color="#FFFFFF" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="wr-cam-02-sag-seffaf-rt-fg-6" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="24%" stop-color="#FFFFFF" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
+    </linearGradient>
+    <mask id="wr-cam-02-sag-seffaf-rt-fm-7">
+      <rect x="0" y="0" width="165" height="340" fill="url(#wr-cam-02-sag-seffaf-rt-fg-6)" />
+    </mask>
+    <filter id="wr-cam-02-sag-seffaf-rt-blm-8" x="-20%" y="-15%" width="140%" height="130%">
+      <feGaussianBlur stdDeviation="2.1" />
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="165" height="340" fill="url(#wr-cam-02-sag-seffaf-rt-cst-9)" />
+  <g mask="url(#wr-cam-02-sag-seffaf-rt-fm-7)">
+      <polygon class="louver-fin" data-u="0.05" points="151,13 167,18 167,37.52 156,32.52" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.37" />
+      <line class="louver-edge" data-u="0.05" x1="151" y1="13" x2="167" y2="18" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.37" />
+      <polygon class="louver-fin" data-u="0.1" points="151,29.54 167,34.54 167,53.77 156,48.77" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.37" />
+      <line class="louver-edge" data-u="0.1" x1="151" y1="29.54" x2="167" y2="34.54" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.37" />
+      <polygon class="louver-fin" data-u="0.15" points="151,45.84 167,50.84 167,69.76 156,64.76" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.38" />
+      <line class="louver-edge" data-u="0.15" x1="151" y1="45.84" x2="167" y2="50.84" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.38" />
+      <polygon class="louver-fin" data-u="0.2" points="143.66,61.87 167,66.87 167,85.48 148.66,80.48" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.39" />
+      <line class="louver-edge" data-u="0.2" x1="143.66" y1="61.87" x2="167" y2="66.87" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.39" />
+      <polygon class="louver-fin" data-u="0.24" points="130.76,77.65 167,82.65 167,100.95 135.76,95.95" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.41" />
+      <line class="louver-edge" data-u="0.24" x1="130.76" y1="77.65" x2="167" y2="82.65" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.41" />
+      <polygon class="louver-fin" data-u="0.29" points="125.63,93.15 167,98.15 167,116.12 130.63,111.12" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.44" />
+      <line class="louver-edge" data-u="0.29" x1="125.63" y1="93.15" x2="167" y2="98.15" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.44" />
+      <polygon class="louver-fin" data-u="0.33" points="118.9,108.38 167,113.38 167,131.01 123.9,126.01" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.47" />
+      <line class="louver-edge" data-u="0.33" x1="118.9" y1="108.38" x2="167" y2="113.38" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.47" />
+      <polygon class="louver-fin" data-u="0.38" points="110.48,123.32 167,128.32 167,145.6 115.48,140.6" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.51" />
+      <line class="louver-edge" data-u="0.38" x1="110.48" y1="123.32" x2="167" y2="128.32" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.51" />
+      <polygon class="louver-fin" data-u="0.42" points="100.46,137.96 167,142.96 167,159.88 105.46,154.88" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.56" />
+      <line class="louver-edge" data-u="0.42" x1="100.46" y1="137.96" x2="167" y2="142.96" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.56" />
+      <polygon class="louver-fin" data-u="0.46" points="89.11,152.3 167,157.3 167,173.84 94.11,168.84" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.62" />
+      <line class="louver-edge" data-u="0.46" x1="89.11" y1="152.3" x2="167" y2="157.3" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.62" />
+      <polygon class="louver-fin" data-u="0.5" points="76.88,166.32 167,171.32 167,187.48 81.88,182.48" fill="url(#wr-cam-02-sag-seffaf-rt-tb-2)" opacity="0.68" />
+      <line class="louver-edge" data-u="0.5" x1="76.88" y1="166.32" x2="167" y2="171.32" stroke="url(#wr-cam-02-sag-seffaf-rt-eb-4)" stroke-width="1" opacity="0.68" />
+      <polygon class="louver-fin" data-u="0.54" points="64.36,180.02 167,185.02 167,200.77 69.36,195.77" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.74" />
+      <line class="louver-edge" data-u="0.54" x1="64.36" y1="180.02" x2="167" y2="185.02" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1" opacity="0.74" />
+      <polygon class="louver-fin" data-u="0.58" points="52.23,193.36 167,198.36 167,213.69 57.23,208.69" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.8" />
+      <line class="louver-edge" data-u="0.58" x1="52.23" y1="193.36" x2="167" y2="198.36" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.8" />
+      <polygon class="louver-fin" data-u="0.62" points="41.18,206.36 167,211.36 167,226.25 46.18,221.25" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.86" />
+      <line class="louver-edge" data-u="0.62" x1="41.18" y1="206.36" x2="167" y2="211.36" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.86" />
+      <polygon class="louver-fin" data-u="0.66" points="31.81,218.97 167,223.97 167,238.39 36.81,233.39" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.91" />
+      <line class="louver-edge" data-u="0.66" x1="31.81" y1="218.97" x2="167" y2="223.97" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.91" />
+      <polygon class="louver-fin" data-u="0.69" points="24.57,231.19 167,236.19 167,250.12 29.57,245.12" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.94" />
+      <line class="louver-edge" data-u="0.69" x1="24.57" y1="231.19" x2="167" y2="236.19" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.94" />
+      <polygon class="louver-fin" data-u="0.73" points="19.71,243 167,248 167,261.41 24.71,256.41" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.97" />
+      <line class="louver-edge" data-u="0.73" x1="19.71" y1="243" x2="167" y2="248" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.97" />
+      <polygon class="louver-fin" data-u="0.76" points="17.32,254.37 167,259.37 167,272.23 22.32,267.23" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.98" />
+      <line class="louver-edge" data-u="0.76" x1="17.32" y1="254.37" x2="167" y2="259.37" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.98" />
+      <polygon class="louver-fin" data-u="0.79" points="17.24,265.27 167,270.27 167,282.53 22.24,277.53" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.98" />
+      <line class="louver-edge" data-u="0.79" x1="17.24" y1="265.27" x2="167" y2="270.27" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.98" />
+      <polygon class="louver-fin" data-u="0.83" points="19.2,275.65 167,280.65 167,292.26 24.2,287.26" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.97" />
+      <line class="louver-edge" data-u="0.83" x1="19.2" y1="275.65" x2="167" y2="280.65" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.97" />
+      <polygon class="louver-fin" data-u="0.85" points="22.8,285.49 167,290.49 167,301.38 27.8,296.38" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.95" />
+      <line class="louver-edge" data-u="0.85" x1="22.8" y1="285.49" x2="167" y2="290.49" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.95" />
+      <polygon class="louver-fin" data-u="0.88" points="27.58,294.73 167,299.73 167,309.82 32.58,304.82" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.93" />
+      <line class="louver-edge" data-u="0.88" x1="27.58" y1="294.73" x2="167" y2="299.73" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.93" />
+      <polygon class="louver-fin" data-u="0.91" points="33.08,303.28 167,308.28 167,317.45 38.08,312.45" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.9" />
+      <line class="louver-edge" data-u="0.91" x1="33.08" y1="303.28" x2="167" y2="308.28" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.9" />
+      <polygon class="louver-fin" data-u="0.93" points="38.82,311.05 167,316.05 167,325.05 43.82,320.05" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.87" />
+      <line class="louver-edge" data-u="0.93" x1="38.82" y1="311.05" x2="167" y2="316.05" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.87" />
+      <polygon class="louver-fin" data-u="0.95" points="44.33,317.89 167,322.89 167,331.89 49.33,326.89" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.84" />
+      <line class="louver-edge" data-u="0.95" x1="44.33" y1="317.89" x2="167" y2="322.89" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.84" />
+      <polygon class="louver-fin" data-u="0.97" points="49.12,323.5 167,328.5 167,337.5 54.12,332.5" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.82" />
+      <line class="louver-edge" data-u="0.97" x1="49.12" y1="323.5" x2="167" y2="328.5" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.82" />
+      <polygon class="louver-fin" data-u="0.98" points="52.2,327 167,332 167,356 57.2,351" fill="url(#wr-cam-02-sag-seffaf-rt-ta-3)" opacity="0.8" />
+      <line class="louver-edge" data-u="0.98" x1="52.2" y1="327" x2="167" y2="332" stroke="url(#wr-cam-02-sag-seffaf-rt-ea-5)" stroke-width="1.15" opacity="0.8" />
+    <g filter="url(#wr-cam-02-sag-seffaf-rt-blm-8)" style="mix-blend-mode:screen">
+      <line x1="64.36" y1="180.02" x2="167" y2="185.02" stroke="#FFFFFF" stroke-width="1.3" opacity="0.19" />
+      <line x1="52.23" y1="193.36" x2="167" y2="198.36" stroke="#FFFFFF" stroke-width="1.3" opacity="0.37" />
+      <line x1="41.18" y1="206.36" x2="167" y2="211.36" stroke="#FFFFFF" stroke-width="1.3" opacity="0.54" />
+      <line x1="31.81" y1="218.97" x2="167" y2="223.97" stroke="#FFFFFF" stroke-width="1.3" opacity="0.68" />
+      <line x1="24.57" y1="231.19" x2="167" y2="236.19" stroke="#FFFFFF" stroke-width="1.3" opacity="0.79" />
+      <line x1="19.71" y1="243" x2="167" y2="248" stroke="#FFFFFF" stroke-width="1.3" opacity="0.85" />
+      <line x1="17.32" y1="254.37" x2="167" y2="259.37" stroke="#FFFFFF" stroke-width="1.3" opacity="0.85" />
+      <line x1="17.24" y1="265.27" x2="167" y2="270.27" stroke="#FFFFFF" stroke-width="1.3" opacity="0.85" />
+      <line x1="19.2" y1="275.65" x2="167" y2="280.65" stroke="#FFFFFF" stroke-width="1.3" opacity="0.85" />
+      <line x1="22.8" y1="285.49" x2="167" y2="290.49" stroke="#FFFFFF" stroke-width="1.3" opacity="0.82" />
+      <line x1="27.58" y1="294.73" x2="167" y2="299.73" stroke="#FFFFFF" stroke-width="1.3" opacity="0.75" />
+      <line x1="33.08" y1="303.28" x2="167" y2="308.28" stroke="#FFFFFF" stroke-width="1.3" opacity="0.66" />
+      <line x1="38.82" y1="311.05" x2="167" y2="316.05" stroke="#FFFFFF" stroke-width="1.3" opacity="0.57" />
+      <line x1="44.33" y1="317.89" x2="167" y2="322.89" stroke="#FFFFFF" stroke-width="1.3" opacity="0.49" />
+      <line x1="49.12" y1="323.5" x2="167" y2="328.5" stroke="#FFFFFF" stroke-width="1.3" opacity="0.42" />
+      <line x1="52.2" y1="327" x2="167" y2="332" stroke="#FFFFFF" stroke-width="1.3" opacity="0.37" />
+    </g>
+  </g>
+  <line x1="164.5" y1="0" x2="164.5" y2="340" stroke="url(#wr-cam-02-sag-seffaf-rt-eg-10)" stroke-width="1" />
+  </g>
+</svg>
