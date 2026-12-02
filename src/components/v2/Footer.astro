@@ -117,7 +117,10 @@ const makaleler = guidesFor(locale).filter((g) => g.featured);
   /* İmza (Padişah 02.12): Semrush footer'ı gibi; sayfanın en altında siyah bant, kilitli cam lameller (Safir & Buzul) boydan boya, üstünde dev kelime işareti. */
   .semse-foot.imza-band { position: relative; isolation: isolate; background: #000; margin-top: 24px; min-height: max(calc(100vw * 340 / 900), calc(var(--wm) * .9)); }
   .imza-band__lamel { position: absolute; z-index: 0; left: 0; right: 0; bottom: 0; aspect-ratio: 900 / 340; pointer-events: none; }
-  .imza-band__lamel > svg { display: block; width: 100%; height: 100%; }
+  .imza-band__lamel { overflow: hidden; }
+  .imza-band__lamel > svg { display: block; width: 125% !important; max-width: none !important; margin-left: -25%; height: 100%; } /* sönük sol uç kadraj dışı (Padişah 02.12) */
   .semse-foot.imza-band > span { position: relative; z-index: 2; color: #f6f6f3; }
+  /* Sol taraf ışıksız kalmasın (Padişah 02.12): alt solda yumuşak mavi ışık, sosyal şablonla aynı. */
+  .semse-foot.imza-band { background-image: radial-gradient(55% 55% at 8% 100%, rgba(56,189,248,.22), rgba(29,78,216,.10) 55%, transparent 100%); }
 </style>
 
