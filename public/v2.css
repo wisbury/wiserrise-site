@@ -621,7 +621,9 @@ body.v2 .v2-hub-son { grid-column: span var(--s3, 1); background: #16244d; borde
   .v2-prose ol > li { padding-left: 48px; }
   .v2-page-faq-l summary { font-size: 19px; }
 }
-/* İmza: Mimari Cam Lameller, köşe sağ üst (Padişah 02.12.2026). Statik; GEO kartı koyu sürüm, Local SEO kartı açık A Mürekkep Cam. */
-.semse[data-iz="superzeka"],.v2-ray-card[data-iz="harita"]{position:relative;isolation:isolate;overflow:hidden}
-.imza-cam{position:absolute;top:0;right:0;width:250px;height:220px;pointer-events:none;z-index:-1;user-select:none}
-@media (max-width:640px){.imza-cam{width:170px;height:150px}}
+/* İmza: Mimari Cam Lameller (Padişah 02.12.2026): hizmet kartlarında yok; yalnız siyah kapanış ekranında (koyu, blok altı) ve footer'da (açık A, sağ üst köşe). Statik. */
+.imza-lamel{position:absolute;display:block;pointer-events:none;user-select:none;z-index:-1;height:auto}
+.cam>.imza-lamel{left:clamp(24px,5vw,64px);bottom:0;width:min(405px,70vw)}
+.v2-foot{position:relative;isolation:isolate;overflow:hidden}
+.v2-foot>.imza-lamel{top:0;right:0;width:clamp(140px,17vw,250px)}
+@media (max-width:640px){.v2-foot>.imza-lamel{width:110px}}
