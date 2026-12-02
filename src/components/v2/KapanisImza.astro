@@ -1,14 +1,12 @@
 ---
 /**
  * Wiserrise imzası, kilitli sürüm (Padişah 30.11 + 02.12.2026): Mimari Cam Lameller, Safir & Buzul, hero yerleşimi.
- * Yalnız siyah kapanış bandının (.cam) altında, tam genişlik, soldan sağa yükselen. Fare ışığı yalnız burada;
- * dokunmatik ve prefers-reduced-motion'da kapalı. Kaynak: nakkashane/tasarim/20261130-imza-cam-lamel (kaynak-padisah.html).
+ * Yalnız siyah kapanış bandının (.cam) altında, tam genişlik, soldan sağa yükselen. Statik, fare efekti yok (Padişah 02.12). Kaynak: nakkashane/tasarim/20261130-imza-cam-lamel (kaynak-padisah.html).
  */
 import svg from '../../assets/imza/cam-hero.svg?raw';
 ---
 
 <div class="imza-hero" aria-hidden="true">
-  <div class="imza-hero__isik"></div>
   <Fragment set:html={svg} />
 </div>
 
@@ -17,40 +15,5 @@ import svg from '../../assets/imza/cam-hero.svg?raw';
   .cam > .imza-hero { position: absolute; z-index: 0; left: 0; right: 0; bottom: 0; height: var(--imza-h); pointer-events: none; overflow: hidden; }
   .cam > .cam-in { position: relative; z-index: 1; }
   .cam > .imza-hero > svg { display: block; width: 100%; height: 100%; }
-  .imza-hero__isik { position: absolute; inset: 0; z-index: 1; opacity: 0; transition: opacity 300ms ease; mix-blend-mode: screen; pointer-events: none; }
-  .imza-hero .louver-edge { transition: filter 160ms linear; }
 </style>
 
-<script>
-  const kapsam = document.querySelectorAll<HTMLElement>('.cam');
-  const sakin = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const fare = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  if (!sakin && fare) {
-    kapsam.forEach((bant) => {
-      const imza = bant.querySelector<HTMLElement>('.imza-hero');
-      if (!imza) return;
-      const isik = imza.querySelector<HTMLElement>('.imza-hero__isik')!;
-      const kenarlar = [...imza.querySelectorAll<SVGElement>('.louver-edge')].map((e) => ({ e, u: parseFloat(e.getAttribute('data-u') || '0.5') }));
-      let raf = 0;
-      bant.addEventListener('mousemove', (ev) => {
-        const r = imza.getBoundingClientRect();
-        const nx = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width));
-        const ny = Math.min(1, Math.max(0, (ev.clientY - r.top) / r.height));
-        cancelAnimationFrame(raf);
-        raf = requestAnimationFrame(() => {
-          isik.style.opacity = '1';
-          isik.style.background = `radial-gradient(280px circle at ${(nx * 100).toFixed(1)}% ${(ny * 100).toFixed(1)}%, rgba(120,190,255,0.22), transparent 72%)`;
-          for (const { e, u } of kenarlar) {
-            const b = Math.exp(-Math.pow(Math.abs(u - nx) / 0.16, 2));
-            e.style.filter = b > 0.12 ? `brightness(${(1 + b * 0.75).toFixed(2)})` : '';
-          }
-        });
-      });
-      bant.addEventListener('mouseleave', () => {
-        cancelAnimationFrame(raf);
-        isik.style.opacity = '0';
-        for (const { e } of kenarlar) e.style.filter = '';
-      });
-    });
-  }
-</script>

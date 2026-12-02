@@ -626,3 +626,8 @@ body.v2 .v2-hub-son { grid-column: span var(--s3, 1); background: #16244d; borde
 .v2-foot{position:relative;isolation:isolate;overflow:hidden}
 .v2-foot>.imza-lamel{top:0;right:0;width:clamp(140px,17vw,250px)}
 @media (max-width:640px){.v2-foot>.imza-lamel{width:110px}}
+
+/* İmza (Padişah 02.12 son): hero altındaki iki vitrin kartında köşe lamel (GEO koyu, Local SEO açık A), siyah kapanış bandında tam imza, footer'da siyah bant. Hareket/fare ışığı YOK. */
+.semse[data-iz="superzeka"],.v2-ray-card[data-iz="harita"]{position:relative;isolation:isolate;overflow:hidden}
+.imza-cam{position:absolute;top:0;right:0;width:250px;height:220px;pointer-events:none;z-index:-1;user-select:none}
+@media (max-width:640px){.imza-cam{width:170px;height:150px}}
