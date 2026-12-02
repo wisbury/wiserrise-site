@@ -1,4 +1,5 @@
 ---
+import KapanisImza from '../../components/v2/KapanisImza.astro';
 import IzIsaret from '../../components/v2/IzIsaret.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AnalizDialog from '../../components/AnalizDialog.astro';
@@ -511,7 +512,7 @@ const description =
 
 <section class="v2-closing" style="padding-top: clamp(72px, 10vw, 120px);">
   <div class="cam" data-iz="kapanis">
-    <img class="imza-lamel" src="/imza/lamel/koyu-01-alt.svg" alt="" aria-hidden="true" width="405" height="135" />
+    <KapanisImza />
     <div class="cam-in" style="width: 100%; max-width: 1312px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 40px; padding: clamp(40px, 6vw, 72px) 0 clamp(40px, 6vw, 72px) clamp(24px, 5vw, 64px); box-sizing: border-box;">
     <div style="position: relative; flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px; padding-right: 24px;">
       <h2 style="margin: 0; font-family: 'Bricolage Grotesque', Geist, sans-serif; font-size: clamp(40px, 6vw, 68px); line-height: 0.98; font-weight: 600; letter-spacing: -0.045em; color: #ffffff; max-width: 520px;">Ihre Kunden suchen Sie. Lassen Sie sich finden.</h2>
