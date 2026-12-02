@@ -1,52 +1,40 @@
 ---
 /**
- * İmza: Mimari Cam Lameller (Padişah 02.12.2026: "ilk imza geometriyi nerelere yerleştirdiysek aynı yerlere").
- * Konumlar ilk imzanın (iç içe üçgen) konumlarıyla aynı: arama → sag (Local SEO, SEO), görünürlük/profil → kose
- * (GEO, Google İşletme Profili), reklam → alt (Google Ads, Meta Ads).
- * Açık kartta açık zemin sürümü A (Mürekkep Cam), `iz-koyu` kartta koyu sürüm (Safir & Buzul). Statik, dekoratif.
- * Eski üçgen: src/lib/iz-isaret.ts (artık kullanılmıyor).
+ * İç içe üçgen işareti, hizmet kartının içine (son çocuk olarak) konur. Tip hizmete göre:
+ * arama → sag (Local SEO, SEO), görünürlük/profil → kose (GEO, Google İşletme Profili), reklam → alt (Google Ads, Meta Ads).
+ * Karta `iz-k iz-k--{tip}` sınıfı verilir; kart işareti kırpar ve içeriği işaretten uzak tutar. Dekoratif, animasyonsuz.
+ * Kaynak ve kurallar: .superpowers/imza-padisah/KURALLAR.md
  */
+import { SAG, KOSE, altBant } from '../../lib/iz-isaret';
+
 interface Props {
   tip: 'sag' | 'kose' | 'alt';
 }
 const { tip } = Astro.props;
-const dosya = tip === 'sag' ? '02-sag' : tip === 'kose' ? '04-kose-sagust' : '01-alt';
-const olcu = tip === 'sag' ? [165, 340] : tip === 'kose' ? [250, 220] : [405, 135];
+const g = globalThis as { __izSayac?: number };
+g.__izSayac = (g.__izSayac ?? 0) + 1;
+const html = tip === 'sag' ? SAG : tip === 'kose' ? KOSE : altBant(`iz-bant-${g.__izSayac}`);
 ---
 
-<img class="iz-isaret iz-lamel iz-lamel--acik" src={`/imza/lamel/acik-${dosya}.svg`} alt="" aria-hidden="true" width={olcu[0]} height={olcu[1]} />
-<img class="iz-isaret iz-lamel iz-lamel--koyu" src={`/imza/lamel/koyu-${dosya}.svg`} alt="" aria-hidden="true" width={olcu[0]} height={olcu[1]} />
+<Fragment set:html={html} />
 
 <style is:global>
-  .iz-k { position: relative; overflow: hidden; isolation: isolate; container-type: inline-size; }
-  .iz-k > .iz-isaret { position: absolute; display: block; pointer-events: none; user-select: none; z-index: -1; height: auto; }
-  .iz-k > .iz-lamel--koyu { display: none; }
-  .iz-k.iz-koyu > .iz-lamel--koyu { display: block; }
-  .iz-k.iz-koyu > .iz-lamel--acik { display: none; }
+  /* Kart: kırpma kutusu ve ölçü kabı. Öndeki renk ve knockout zemini açık kartta lacivert/beyaz, koyu kartta nane/lacivert. */
+  .iz-k { position: relative; overflow: hidden; container-type: inline-size; --iz-on: #16244d; --iz-zemin: #ffffff; }
+  .iz-k.iz-koyu { --iz-on: #7ff0e3; --iz-zemin: #16244d; }
+  .iz-k > .iz-isaret { position: absolute; display: block; pointer-events: none; }
 
-  /* 1 · Sağ kenar: kart genişliğinin %26'sı, en çok 165 px; içerik lamelden 64 px uzak. */
-  .iz-k--sag { --iz-w: min(26cqw, 165px); }
-  .iz-k--sag > .iz-isaret { right: 0; top: 50%; transform: translateY(-50%); width: var(--iz-w); max-height: 100%; object-fit: contain; object-position: right center; }
-  .iz-k--sag > :not(.iz-isaret) { margin-right: calc(var(--iz-w) + 64px - 32px); }
+  /* 1 · Sağ kenar: görünen derinlik kart genişliğinin %34'ü, en fazla kart yüksekliğinin %92'si; içerik ucuna 40 px kala biter. */
+  .iz-k--sag > .iz-isaret { right: 0; top: 50%; transform: translateY(-50%); width: 34cqw; height: auto; max-height: 92%; aspect-ratio: 0.734; stroke-width: clamp(1.2px, calc(1.1px + 0.0797cqw), 1.8px); }
+  .iz-k--sag > :not(.iz-isaret) { margin-right: calc(34cqw + 40px - 32px); }
 
-  /* 2 · Köşe (sağ üst): kart genişliğinin %28'i, en çok 160 px; başlık satırları köşenin soluna. */
-  .iz-k--kose { --iz-w: min(28cqw, 160px); }
-  .iz-k--kose > .iz-isaret { top: 0; right: 0; width: var(--iz-w); }
-  .iz-k--kose > :nth-child(1), .iz-k--kose > :nth-child(2) { margin-right: calc(var(--iz-w) * 0.55); }
+  /* 2 · Köşe rozeti: kutu kenarı 0,297 · kısa kenar (kısa kenar en fazla 340 px kabul edilir); başlık satırları rozetin soluna, metin altına. */
+  .iz-k--kose { --iz-s: min(29.7cqw, 101px); }
+  .iz-k--kose > .iz-isaret { top: 0; right: 0; width: var(--iz-s); height: var(--iz-s); stroke-width: clamp(1.2px, calc(1.1px + min(0.0986cqw, 0.335px)), 1.8px); }
+  .iz-k--kose > :nth-child(1), .iz-k--kose > :nth-child(2) { margin-right: calc(var(--iz-s) + 40px - 32px); }
+  .iz-k--kose > :nth-child(3) { margin-top: max(0px, calc(var(--iz-s) - 82px)); }
 
-  /* 3 · Alt (blok altı, sağ alt): yükseklik 96 px; içerik 64 px yukarıda biter. */
-  .iz-k--alt { padding-bottom: 112px !important; }
-  .iz-k--alt > .iz-isaret { right: 0; bottom: 0; width: auto; height: 96px; }
-
-  @media (max-width: 640px) {
-    /* Telefonda kart tek sütun, örnek kutu tam genişlik: sağ kenar lameli üst bloğa (başlık hizası) çıkar. */
-    .iz-k--sag { --iz-w: min(24cqw, 96px); }
-    .iz-k--sag > .iz-isaret { top: 0; transform: none; max-height: 180px; object-position: right top; }
-    .iz-k--sag > :not(.iz-isaret) { margin-right: 0; }
-    .iz-k--sag > :nth-child(1), .iz-k--sag > :nth-child(2) { margin-right: calc(var(--iz-w) * 0.6); }
-    .iz-k { min-width: 0; max-width: 100%; }
-    .iz-k--kose { --iz-w: min(32cqw, 120px); }
-    .iz-k--alt { padding-bottom: 96px !important; }
-    .iz-k--alt > .iz-isaret { height: 78px; }
-  }
+  /* 3 · Alt bant: bant 47 px; içerik dişlerin tepesine 40 px kala biter. */
+  .iz-k--alt { padding-bottom: 87px !important; }
+  .iz-k--alt > .iz-isaret { left: 0; right: 0; bottom: 0; }
 </style>
