@@ -11,7 +11,9 @@ import svg from '../../assets/imza/cam-hero.svg?raw';
 </div>
 
 <style is:global>
-  .cam:has(> .imza-hero) { --imza-h: clamp(150px, 24vw, 360px); padding-bottom: calc(var(--imza-h) + 64px); }
+  .cam:has(> .imza-hero) { --imza-h: clamp(90px, 11vw, 160px); min-height: 0 !important; padding-bottom: calc(var(--imza-h) + 8px); }
+  /* Semrush vurgu bloğu gibi kısa: içerik + imza, ekranı doldurmaz (Padişah 02.12). */
+  .cam:has(> .imza-hero) > .cam-in { padding-top: clamp(40px, 4vw, 56px) !important; padding-bottom: 16px !important; }
   .cam > .imza-hero { position: absolute; z-index: 0; left: 0; right: 0; bottom: 0; height: var(--imza-h); pointer-events: none; overflow: hidden; }
   .cam > .cam-in { position: relative; z-index: 1; }
   .cam > .imza-hero > svg { display: block; width: 100%; height: 100%; }
