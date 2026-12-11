@@ -177,7 +177,22 @@ details[open] .v2-faq-plus { transform: rotate(45deg); }
   .wz-scene { padding: 14px; }
   .wz-card { padding: 16px; }
   .wz-h { font-size: 17px; }
+  /* Genel görünüm sahnesi: platform seçici her zaman kendi satırında, menü sola hizalı açılır.
+     Sağa hizalıyken seçici alt satıra kırılınca menü kartın sol kenarından taşıyordu. */
+  .v2-hl .wz-card div:has(> span .wz-lbl) { flex-direction: column; align-items: flex-start !important; }
+  .v2-hl .wz-menu { right: auto !important; left: 0; }
 }
+/* Telefonda GEO paneli: sahneler 340 px genişliğinde bir tuvale çizilir, pano bundan darsa tuval orantılı
+   küçülür (pano yüksekliği de onunla). Tuval 340 px'in altına inmez, içerik kırılıp panodan taşmaz.
+   tan(atan2(a, b)) = a / b: uzunluğu uzunluğa bölüp birimsiz ölçek verir. */
+@media (max-width: 720px) {
+  @supports (scale: tan(atan2(1cqw, 1px))) {
+    .v2-hl .wz-frame { container-type: inline-size; }
+    .v2-hl .wz-frame > .wz-stage { --s: min(1, tan(atan2(100cqw, 340px))); height: calc(430px * var(--s)); }
+    .v2-hl .wz-frame > .wz-stage > .wz-scene { inset: auto; left: 50%; top: 50%; width: calc(100cqw / var(--s)); height: 430px; margin: -215px 0 0 calc(-50cqw / var(--s)); scale: var(--s); }
+  }
+}
+.wz-press { white-space: nowrap; }
 
 /* ---------- Hero altı: hover ile genişleyen kartlar + profil taraması ---------- */
 .gp-text { display: flex; flex-direction: column; gap: 18px; min-width: 0; flex: 1 1 auto; }
