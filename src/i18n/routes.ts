@@ -131,6 +131,10 @@ export const ROUTES = {
     de: '/tools/google-unternehmensprofil-analyse',
   },
 
+  // E-mail offer page (WR-20261221-005): sent only by e-mail after a positive reply and the video analysis.
+  // tr/de only, two variants as slug (ilk-3 / ilk-sayfa, top-3 / erste-seite). noindex, out of the sitemap and robots.
+  offer: { tr: '/teklif', de: '/angebot' },
+
   // Thank-you page the analysis form redirects to (public/js/script.js). noindex, kept out of the sitemap.
   thanks: { en: '/success', tr: '/success', de: '/success' },
 

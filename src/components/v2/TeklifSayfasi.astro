@@ -1,0 +1,109 @@
+---
+/**
+ * E-posta teklif sayfası (WR-20261221-005). Metin ve onay kapısı: src/data/teklif.ts.
+ * Arama motorlarına kapalı (noindex, robots.txt ve site haritası dışında).
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AnalizDialog from '../AnalizDialog.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import { CONTACT_EMAIL } from '../../i18n/ui';
+import { METIN, TEKLIF_ONAY, VARYANT_SLUG, eksikler, type TeklifDil, type TeklifVaryant } from '../../data/teklif';
+
+interface Props {
+  dil: TeklifDil;
+  varyant: TeklifVaryant;
+}
+const { dil, varyant } = Astro.props;
+const m = METIN[dil];
+const email = CONTACT_EMAIL[dil];
+const fiyat = TEKLIF_ONAY.fiyat[dil];
+const randevu = TEKLIF_ONAY.randevu[dil];
+const odeme = TEKLIF_ONAY.odeme[dil];
+const onizleme = eksikler(dil).length > 0;
+---
+
+<BaseLayout
+  locale={dil}
+  route="offer"
+  slug={VARYANT_SLUG[dil][varyant]}
+  title={m.title}
+  description={m.description}
+  design="v2"
+  noindex
+>
+
+<Header locale={dil} route="offer" slug={VARYANT_SLUG[dil][varyant]} />
+
+<main id="main" class="v2-page teklif">
+  <div class="v2-top v2-top-renk">
+    <section class="v2-page-hero">
+      <span class="v2-eyebrow">{m.eyebrow}</span>
+      <h1>{m.h1[varyant]}</h1>
+      <p class="v2-page-lede">{m.soz[varyant]}</p>
+      <div class="v2-page-actions">
+        {randevu
+          ? <a class="btn v2-btn-firuze" href={randevu}>{m.randevu}</a>
+          : <span class="btn v2-btn-firuze yer-tutucu">{m.randevu} {m.yerTutucu.randevu}</span>}
+      </div>
+    </section>
+  </div>
+
+  <section class="teklif-govde">
+    <ul class="teklif-ilkeler">
+      {m.ilkeler.map((i) => (
+        <li>
+          <h2>{i.baslik}</h2>
+          <p>{i.metin ?? m.soz[varyant]}</p>
+        </li>
+      ))}
+    </ul>
+
+    <h2>{m.programBaslik}</h2>
+    <p>{m.programGiris}</p>
+    <ol class="teklif-program">
+      {m.program.map((p) => (
+        <li><strong>{p.hafta}</strong> {p.metin}</li>
+      ))}
+    </ol>
+    <p>{m.programSon}</p>
+
+    <div class="teklif-fiyat">
+      <h2>{m.fiyatBaslik}</h2>
+      <p class={fiyat ? '' : 'yer-tutucu'}>{fiyat ?? m.yerTutucu.fiyat}</p>
+      <p>{m.soz[varyant]}</p>
+      <div class="v2-page-actions">
+        {randevu
+          ? <a class="btn v2-btn-firuze" href={randevu}>{m.randevu}</a>
+          : <span class="btn v2-btn-firuze yer-tutucu">{m.yerTutucu.randevu}</span>}
+        {odeme
+          ? <a class="btn" href={odeme}>{m.odeme}</a>
+          : <span class="btn yer-tutucu">{m.odeme} {m.yerTutucu.odeme}</span>}
+      </div>
+    </div>
+
+    <p class="teklif-not">{m.not} <a href={`mailto:${email}`}>{email}</a></p>
+    {onizleme && <p class="teklif-onizleme">{m.onayBekliyor}</p>}
+  </section>
+</main>
+
+<AnalizDialog locale={dil} email={email} />
+
+<Footer locale={dil} email={email} news={false} />
+
+</BaseLayout>
+
+<style>
+  .teklif-govde { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+  .teklif-govde h2 { margin: 40px 0 12px; }
+  .teklif-ilkeler { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+  .teklif-ilkeler li { border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 12px; padding: 18px; }
+  .teklif-ilkeler h2 { margin: 0 0 8px; font-size: 1.05rem; }
+  .teklif-ilkeler p { margin: 0; }
+  .teklif-program { padding-left: 20px; display: grid; gap: 10px; }
+  .teklif-fiyat { margin-top: 40px; padding: 24px; border-radius: 14px; background: rgba(0, 0, 0, 0.03); }
+  .teklif-fiyat h2 { margin-top: 0; }
+  .teklif-not { margin-top: 32px; }
+  .yer-tutucu { outline: 2px dashed #d97706; outline-offset: 3px; }
+  .teklif-onizleme { margin-top: 24px; padding: 12px 14px; border-radius: 10px; background: #fff7ed; color: #9a3412; font-size: 0.92rem; }
+</style>

@@ -22,7 +22,7 @@ export default defineConfig({
         defaultLocale: 'en',
         locales: { en: 'en', tr: 'tr', de: 'de' },
       },
-      filter: (page) => !/\/(success)(\/|$)/.test(page),
+      filter: (page) => !/\/(success|teklif|angebot)(\/|$)/.test(page),
       serialize(item) {
         // Astro emits directory-format URLs with a trailing slash; strip it so
         // sitemap <loc> matches the canonical tags exactly. The root keeps its

@@ -6,5 +6,7 @@ Disallow: /de/success
 Disallow: /apply
 Disallow: /tr/apply
 Disallow: /de/apply
+Disallow: /tr/teklif
+Disallow: /de/angebot
 
 Sitemap: https://wiserrise.com/sitemap-index.xml

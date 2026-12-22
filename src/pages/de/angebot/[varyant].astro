@@ -1,0 +1,11 @@
+---
+/** E-Mail-Angebotsseite, DE: /de/angebot/top-3 und /de/angebot/erste-seite. Onay kapısı: src/data/teklif.ts */
+import TeklifSayfasi from '../../../components/v2/TeklifSayfasi.astro';
+import { sayfalar } from '../../../data/teklif';
+
+export function getStaticPaths() {
+  return sayfalar('de', import.meta.env.DEV);
+}
+const { varyant } = Astro.props;
+---
+<TeklifSayfasi dil="de" varyant={varyant} />

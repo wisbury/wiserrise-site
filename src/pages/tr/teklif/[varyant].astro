@@ -1,0 +1,11 @@
+---
+/** E-posta teklif sayfası, TR: /tr/teklif/ilk-3 ve /tr/teklif/ilk-sayfa. Onay kapısı: src/data/teklif.ts */
+import TeklifSayfasi from '../../../components/v2/TeklifSayfasi.astro';
+import { sayfalar } from '../../../data/teklif';
+
+export function getStaticPaths() {
+  return sayfalar('tr', import.meta.env.DEV);
+}
+const { varyant } = Astro.props;
+---
+<TeklifSayfasi dil="tr" varyant={varyant} />
